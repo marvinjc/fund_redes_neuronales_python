@@ -1,3 +1,5 @@
+![Fundamentos de Redes Neuronales con Python — SINT-666](assets/banner-fundamentos-redes.jpg)
+
 # Fundamentos de Redes Neuronales con Python
 
 Repositorio de laboratorios del curso **SINT-666 Fundamentos de Redes Neuronales con Python** (Desarrollo de aplicaciones en Python).
