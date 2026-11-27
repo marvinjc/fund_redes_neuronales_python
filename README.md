@@ -17,9 +17,11 @@ Repositorio de laboratorios del curso **SINT-666 Fundamentos de Redes Neuronales
 
 ## Contenido
 
-- `laboratorio_1.ipynb` — Laboratorio 1
-- `laboratorio_1.2.ipynb` — Laboratorio 1 (parte 2)
-- `laboratorio_2.ipynb` — Laboratorio 2
+- `laboratorio_1.ipynb` — Laboratorio 1: primera red neuronal
+- `laboratorio_1.2.ipynb` — Laboratorio 1, parte 2
+- `datos_creditos_estudiantes.csv` — Datos de créditos de estudiantes (laboratorio 1)
+- `laboratorio_2.ipynb` — Laboratorio 2: empresa de delivery
 - `datos_lab2_delivery.csv` — Datos del laboratorio 2
-- `datos_creditos_estudiantes.csv` — Datos de créditos de estudiantes
 - `Laboratorio2_Parte2_investigacion.pdf` — Investigación de la parte 2 del laboratorio 2
+- `laboratorio_3.ipynb` — Laboratorio 3: FinGuard AI, clasificación de fraude en transacciones
+- `FinGuard_AI_transacciones.csv` — Transacciones sintéticas del laboratorio 3 (`fraude` como etiqueta)
