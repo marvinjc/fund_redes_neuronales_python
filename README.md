@@ -28,3 +28,4 @@ Repositorio de laboratorios del curso **SINT-666 Fundamentos de Redes Neuronales
 - `laboratorio_3.ipynb` — Laboratorio 3: FinGuard AI, clasificación de fraude en transacciones
 - `FinGuard_AI_transacciones.csv` — Transacciones sintéticas del laboratorio 3 (`fraude` como etiqueta)
 - `Laboratorio_3_Parte_2_investigacion.pdf` — Investigación de la parte 2 del laboratorio 3
+- `proyecto_final.ipynb` — Proyecto final: experimentos controlados, comparación de modelos y recomendación empresarial (FinGuard AI)
